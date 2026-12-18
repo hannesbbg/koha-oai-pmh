@@ -1,0 +1,11 @@
+C:\Users\johan\Desktop\Spring\koha-oai-pmh\src\main\java\com\kohatest\CatalogMergeApplication.java
+C:\Users\johan\Desktop\Spring\koha-oai-pmh\src\main\java\com\kohatest\config\KohaOaiProperties.java
+C:\Users\johan\Desktop\Spring\koha-oai-pmh\src\main\java\com\kohatest\config\OpenApiConfig.java
+C:\Users\johan\Desktop\Spring\koha-oai-pmh\src\main\java\com\kohatest\dto\MarcControlFieldDto.java
+C:\Users\johan\Desktop\Spring\koha-oai-pmh\src\main\java\com\kohatest\dto\MarcDataFieldDto.java
+C:\Users\johan\Desktop\Spring\koha-oai-pmh\src\main\java\com\kohatest\dto\MarcRecordDto.java
+C:\Users\johan\Desktop\Spring\koha-oai-pmh\src\main\java\com\kohatest\dto\MarcSubfieldDto.java
+C:\Users\johan\Desktop\Spring\koha-oai-pmh\src\main\java\com\kohatest\handler\KohaHandler.java
+C:\Users\johan\Desktop\Spring\koha-oai-pmh\src\main\java\com\kohatest\oai\KohaMarcXmlParser.java
+C:\Users\johan\Desktop\Spring\koha-oai-pmh\src\main\java\com\kohatest\oai\KohaOaiClient.java
+C:\Users\johan\Desktop\Spring\koha-oai-pmh\src\main\java\com\kohatest\rest\CatalogController.java
