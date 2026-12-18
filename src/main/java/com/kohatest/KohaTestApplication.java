@@ -6,9 +6,9 @@ import org.springframework.boot.context.properties.ConfigurationPropertiesScan;
 
 @SpringBootApplication
 @ConfigurationPropertiesScan
-public class CatalogMergeApplication {
+public class KohaTestApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(CatalogMergeApplication.class, args);
+        SpringApplication.run(KohaTestApplication.class, args);
     }
 }
